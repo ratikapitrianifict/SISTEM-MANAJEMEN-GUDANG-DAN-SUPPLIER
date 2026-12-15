@@ -1,5 +1,13 @@
 # Sistem Manajemen Gudang dan Supplier (WMS Inventory)
 
+### Anggota Kelompok
+
+| No | Nama | NIM |
+|---|---|---|
+| 1 | Fajri Fakhrurrozi | 4112755201250009 |
+| 2 | Muhammad Fauzi | 42112755201250060 |
+| 3 | Ratika Pitriani | 42112755201250010 |
+
 Aplikasi web **Warehouse Management System (WMS Inventory)** berbasis PHP dan MySQL untuk mengelola persediaan barang gudang, data supplier, pengajuan permintaan stok, penerbitan *Purchase Order* (PO), penerimaan barang, mutasi kartu stok, hingga laporan inventaris.
 
 ---
@@ -110,3 +118,9 @@ Aplikasi web **Warehouse Management System (WMS Inventory)** berbasis PHP dan My
 | Admin Gudang | `admin` | `admin123` |
 | Kepala Gudang | `kepala` | `kepala123` |
 | Direktur | `direktur` | `direktur123` |
+
+---
+
+## Presentasi
+
+- **Slide Presentasi (Canva):** https://canva.link/qoqzcq9azpxk16t
