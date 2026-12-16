@@ -121,6 +121,7 @@ Aplikasi web **Warehouse Management System (WMS Inventory)** berbasis PHP dan My
 
 ---
 
-## Presentasi
+## Presentasi & Video Demo
 
 - **Slide Presentasi (Canva):** https://canva.link/qoqzcq9azpxk16t
+- **Video Demo (Google Drive):** https://drive.google.com/drive/folders/1MRug5J99MN6nkkYgu3EGWU-oUxKKb3do
